@@ -12,9 +12,7 @@ Best in value against all other tools.
 | Tool | What it does |
 |------|--------------|
 | **Regen** |  On-call and incident Management. It handles alert routing, incidents, oncall schedules, bidirectional synch Slack/Teams, and AI assist post-mortems, summaries and hadnoff digests. |
-| **AI SRE** |  Adaptive Root Cause Analysis. It handles investigation, hypothesis making, hypothesis validation, reasoning overrides, RCA library, fed Code and Telemetry data with Read Only Access. 
-Autoheal Runbook. It handles fix investigation, rollout validation, fallback rollback, reasoning overrides, Auto PRs, Runbook library, TelevisionOps.
-A chat for anybody to talk with their observability and infrastructure.|
+| **AI SRE** |  Adaptive Root Cause Analysis. It handles investigation, hypothesis making, hypothesis validation, reasoning overrides, RCA library, fed Code and Telemetry data with Read Only Access, Autoheal Runbooks, handles fix investigation, rollout validation, fallback rollback, reasoning overrides, Auto PRs, Runbook library, TelevisionOps. A chat for anybody to talk with their observability and infrastructure.|
  
 ## What Makes It Different
  
